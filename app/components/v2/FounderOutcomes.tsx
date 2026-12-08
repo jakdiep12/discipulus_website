@@ -39,6 +39,8 @@ interface FeaturedCompany {
   // Tailwind size override for the corner logo. Square or tall lockups
   // render tiny in the default wordmark-shaped box, so they set their own.
   logoClass?: string;
+  // Short outcome badge shown in the card's top-right corner, e.g. "Acquired".
+  tag?: string;
 }
 
 const founders: FeaturedCompany[] = [
@@ -48,6 +50,7 @@ const founders: FeaturedCompany[] = [
     url: "https://www.runetech.co/",
     headshot: "/founders/peter.jpg",
     logo: "/companies/rune.png",
+    tag: "Acquired",
     desc: "AI-enabled predictive logistics for the military.",
     testimonial:
       "It's safe to say that the Discipulus Cohort was a game changing experience. The opportunity to learn from established entrepreneurs, dedicate time to creating my initial pitch deck and presenting it to world class investors was an incredible opportunity that every defense tech founder needs.",
@@ -296,6 +299,11 @@ const FounderCard: React.FC<{ founder: typeof founders[number] }> = ({ founder }
         {/* Front — founder photo when we have one; otherwise the company
             logo centred on the card, falling back to a wordmark in type. */}
         <div className="absolute inset-0 [backface-visibility:hidden] overflow-hidden border border-white/10">
+          {founder.tag && (
+            <span className="absolute top-5 sm:top-7 right-5 sm:right-7 z-10 bg-white text-navy font-mono text-[0.62rem] sm:text-[0.7rem] font-semibold tracking-[0.16em] uppercase px-2.5 py-1 sm:px-3 sm:py-1.5">
+              {founder.tag}
+            </span>
+          )}
           {founder.headshot ? (
             <>
               <Image
