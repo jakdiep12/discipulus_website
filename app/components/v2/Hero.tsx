@@ -70,11 +70,13 @@ const Hero: React.FC = () => {
       {/* Hero text — below the video, on solid navy */}
       <div className="px-6 sm:px-10 lg:px-16 pt-14 pb-16 sm:pb-20 relative z-10">
         <div className="max-w-[1200px] mx-auto text-center">
-          <Reveal>
-            <p className="font-mono text-[0.75rem] sm:text-[0.72rem] text-white/60 tracking-[0.14em] uppercase mb-3">
-              Founder Residency \u00B7 <span className="font-bold">March&nbsp;22&nbsp;\u2013&nbsp;April&nbsp;1,&nbsp;2027</span> \u00B7 <span className="el-segundo">El&nbsp;Segundo</span>, CA
-            </p>
-          </Reveal>
+          <WordReveal
+            as="p"
+            speed={30}
+            className="font-mono text-[0.75rem] sm:text-[0.72rem] text-white/60 tracking-[0.14em] uppercase mb-3"
+          >
+            {"Founder Residency \u00B7 El Segundo, CA"}
+          </WordReveal>
 
           <WordReveal
             as="h1"
