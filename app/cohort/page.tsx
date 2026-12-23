@@ -40,7 +40,7 @@ export default function CohortPage() {
             <Reveal>
               <div className="text-center md:text-left">
                 <p className="font-mono text-[0.75rem] text-white/60 tracking-[0.14em] uppercase mb-3">
-                  Spring Cohort · <span className="el-segundo">El&nbsp;Segundo</span>, CA
+                  Spring Cohort · <span className="font-bold">March&nbsp;22&nbsp;–&nbsp;April&nbsp;1,&nbsp;2027</span> ·<span className="el-segundo">El&nbsp;Segundo</span>, CA
                 </p>
                 <h1 className="font-freight text-[clamp(1.75rem,5vw,4rem)] font-normal leading-[1.1] text-white max-w-[700px] mx-auto md:mx-0 mb-5">
                   Discipulus Cohort
