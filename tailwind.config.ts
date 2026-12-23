@@ -134,6 +134,7 @@ module.exports = {
   			freight: ['"freight-display-pro"', 'serif'],
   			sans: ['var(--font-dm-sans)', '"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
   			mono: ['var(--font-jetbrains-mono)', '"JetBrains Mono"', 'monospace'],
+  			tech: ['var(--font-space-mono)', '"Space Mono"', 'monospace'],
   		},
   		transitionTimingFunction: {
   			'8vc': 'cubic-bezier(.246,.75,.187,1)',

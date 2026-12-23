@@ -1,6 +1,6 @@
 import './globals.css'
 import type { Metadata } from 'next'
-import { DM_Sans, JetBrains_Mono } from 'next/font/google'
+import { DM_Sans, JetBrains_Mono, Space_Mono } from 'next/font/google'
 import Script from 'next/script'
 import AnnouncementBanner from './components/AnnouncementBanner'
 import CookieBanner from './components/CookieBanner'
@@ -8,6 +8,7 @@ import PageTransition from './components/v2/PageTransition'
 
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans' })
 const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], weight: ['300', '400', '500'], variable: '--font-jetbrains-mono' })
+const spaceMono = Space_Mono({ subsets: ['latin'], weight: ['400', '700'], variable: '--font-space-mono' })
 const ogImageUrl = 'https://www.discipulusventures.com/og-image-v2.png'
 
 export const metadata: Metadata = {
@@ -52,7 +53,7 @@ export default function RootLayout({
       <head>
         <link rel="stylesheet" href="https://use.typekit.net/bzq7scp.css" />
       </head>
-      <body className={`${dmSans.variable} ${jetbrainsMono.variable} font-sans`}>
+      <body className={`${dmSans.variable} ${jetbrainsMono.variable} ${spaceMono.variable} font-sans`}>
         <AnnouncementBanner />
         <PageTransition>
           {children}
